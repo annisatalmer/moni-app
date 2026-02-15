@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>MONI App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+
+    <script>
+        // Ini settingan warna MONI kamu
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#19e6c4",
+                        "background-light": "#f6f8f8",
+                        "background-dark": "#11211e",
+                        "moni-dark": "#0d3a33",
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Efek kaca dan cahaya yang ada di desain Stitch kamu */
+        .glass-morphism {
+            background: rgba(25, 230, 196, 0.1);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(25, 230, 196, 0.2);
+        }
+
+        .radial-glow {
+            background: radial-gradient(circle at center, rgba(25, 230, 196, 0.15) 0%, rgba(246, 248, 248, 0) 70%);
+        }
+
+        .logo-shape-1 {
+            background: linear-gradient(135deg, #19e6c4 0%, #12bda0 100%);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark overflow-hidden font-['Inter']">
+
+    <div class="relative min-h-screen w-full flex flex-col items-center justify-between py-16 px-8 overflow-hidden">
+        <div class="absolute inset-0 radial-glow"></div>
+
+        <div class="h-10"></div>
+
+        <div class="relative flex flex-col items-center justify-center">
+            <div class="relative w-32 h-32 mb-8 flex items-center justify-center">
+                <div class="absolute w-10 h-24 rounded-full logo-shape-1 transform -translate-x-6 rotate-12 shadow-lg">
+                </div>
+                <div class="absolute w-10 h-16 rounded-full glass-morphism transform translate-y-2 z-10"></div>
+                <div class="absolute w-10 h-24 rounded-full logo-shape-1 transform translate-x-6 -rotate-12 shadow-lg">
+                </div>
+            </div>
+
+            <div class="text-center">
+                <h1 class="text-4xl font-bold tracking-[0.4em] text-moni-dark dark:text-primary mb-2">MONI</h1>
+                <p class="text-moni-dark/40 dark:text-primary/40 text-xs font-semibold tracking-widest uppercase">
+                    Personal Finance</p>
+            </div>
+        </div>
+
+        <div class="flex flex-col items-center gap-6">
+            <div class="flex space-x-2">
+                <div class="w-1.5 h-1.5 rounded-full bg-primary animate-bounce"></div>
+                <div class="w-1.5 h-1.5 rounded-full bg-primary animate-bounce [animation-delay:-0.15s]"></div>
+                <div class="w-1.5 h-1.5 rounded-full bg-primary animate-bounce [animation-delay:-0.3s]"></div>
+            </div>
+
+            <div class="flex flex-col items-center">
+                <span class="text-[10px] text-moni-dark/30 dark:text-primary/30 uppercase tracking-[0.2em]">Powered
+                    by</span>
+                <div class="flex items-center mt-1">
+                    <span class="material-icons text-xs text-primary mr-1">security</span>
+                    <span class="text-xs font-semibold text-moni-dark/60 dark:text-primary/60">SecureSync</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
